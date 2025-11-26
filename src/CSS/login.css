@@ -1,0 +1,13 @@
+.login {
+  font-family: cursive;
+  display: flex;
+  text-align: center;
+  flex-direction: column;
+  align-items: center;
+}
+
+.input {
+  font-family: cursive;
+  text-align: center;
+  margin: 2px;
+}
